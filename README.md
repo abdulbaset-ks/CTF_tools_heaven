@@ -250,6 +250,20 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 
 ### Resources
 
+**Packet capture practice.** Which IPv4 address did the DHCP server assign to the client?
+Download Wireshark’s four-packet [dhcp.pcap sample](https://raw.githubusercontent.com/wireshark/wireshark/v4.4.0/test/captures/dhcp.pcap) and read it locally with [tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html).
+
+```sh
+tcpdump -nn -v -r dhcp.pcap
+```
+
+<details>
+<summary>Check your answer</summary>
+
+The client received `192.168.0.10`. Follow DHCP option 53 through Discover, Offer, Request, and ACK. In the ACK packet, `Your-IP` shows the assigned address and `Server-ID` identifies the server as `192.168.0.1`.
+
+</details>
+
 ## OSINT
 
 - Mail from LinkedIn: Chrome extension to **find email addresses from Linkedin page**
