@@ -52,7 +52,8 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 #### Tools
 
 - John Hammond - Katana: **huge repo of very useful CTF tools**
-- Cyberchef: huge tool to perform **every type of calculation of any category**
+- [CyberChef](https://gchq.github.io/CyberChef/) chains decoding operations in the browser. For offline use, unzip the [official release](https://github.com/gchq/CyberChef/releases/latest) and open the HTML file.
+  - Try `NDMgNTQgNDY=` as input. **From Base64** gives `43 54 46`. Add **From Hex** to the same recipe to read `CTF`.
 - Hex Editor: online **hex editor** for files
 - Online Converter: **ASCII/Hex/Dec/Bin/b64 converter** tool online
 - XOR Calculator
