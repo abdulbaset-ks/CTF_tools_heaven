@@ -92,7 +92,6 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 - [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework): **Exploit framework** with thousands of modules
 - [trustedsec/social-engineer-toolkit](https://github.com/trustedsec/social-engineer-toolkit): **Social engineering toolkit** for phishing and payload delivery
 - [beefproject/beef](https://github.com/beefproject/beef): **Browser exploitation framework** for XSS and hooking
-- [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon): **Autonomous AI pentest agent**. The open-source edition is AGPL-3.0; the web dashboard and automated remediation are in a paid Pro edition
 
 ### Resources
 
