@@ -68,7 +68,7 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 
 - [JohnHammond/katana](https://github.com/JohnHammond/katana): **automatic CTF challenge solver** written in Python 3
 - [JohnHammond/ctf-katana](https://github.com/JohnHammond/ctf-katana): **listing of tools and commands** for CTF challenges (2018 reference)
-- [gchq/CyberChef](https://github.com/gchq/CyberChef): **Cyber Swiss Army Knife** for encoding, encryption and data analysis ([web app](https://gchq.github.io/CyberChef/))
+- [gchq/CyberChef](https://github.com/gchq/CyberChef): **Cyber Swiss Army Knife** for encoding, encryption and data analysis ([web app](https://gchq.github.io/CyberChef/), [offline ZIP](https://github.com/gchq/CyberChef/releases/latest))
 - [cryptii](https://cryptii.com/): online **modular converter** for encodings and encryption
 - [hexed.it](https://hexed.it/): browser-based **hex editor** for online and offline files
 - [regex101](https://regex101.com/): online **regular expression** tester and debugger
@@ -98,6 +98,8 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 - [ASCII table](https://www.asciitable.com/): character codes in hex, octal, decimal and HTML
 - [CTF-Wiki/CTF-Wiki](https://github.com/CTF-Wiki/CTF-Wiki): **CTF knowledge base** covering the basic techniques, organized by topic
 - [apsdehal/awesome-ctf](https://github.com/apsdehal/awesome-ctf): **curated list** of CTF frameworks, libraries, resources and software
+
+**Try a CyberChef recipe.** Enter `NDMgNTQgNDY=` and add **From Base64**. The output is `43 54 46`. Add **From Hex** below it to read `CTF`.
 
 ## Cryptography [My Favorite]
 
